@@ -1,0 +1,512 @@
+/* ============================================================
+   Nexus — Broadsheet Theme  v1.0.0
+   Author: ResofireV2
+   ============================================================
+   Philosophy:
+   - Black-on-cream newspaper aesthetic, light mode only
+   - Playfair Display serif throughout
+   - 2-column card grid feed with space tag above title
+   - Heavy 3px topbar bottom border — the masthead rule
+   - Dateline injected by theme.js into the sidebar logo area
+   - No colour overrides — admin accent applies as the sole hue
+   ============================================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Playfair+Display+SC:wght@400;700&display=swap');
+
+/* ── Light mode only ─────────────────────────────────────── */
+
+/* ── Global font ─────────────────────────────────────────── */
+[data-theme="light"] html,
+[data-theme="light"] body,
+[data-theme="light"] .feed-title,
+[data-theme="light"] .thread-title,
+[data-theme="light"] .thread-preview,
+[data-theme="light"] .thread-tag,
+[data-theme="light"] .sb-item-name,
+[data-theme="light"] .sb-sub-name,
+[data-theme="light"] .sb-label,
+[data-theme="light"] .part-label,
+[data-theme="light"] .last-ago,
+[data-theme="light"] .post-title,
+[data-theme="light"] .post-body,
+[data-theme="light"] .reply-text,
+[data-theme="light"] .reply-author,
+[data-theme="light"] .rw-label,
+[data-theme="light"] .stat-n,
+[data-theme="light"] .p-name,
+[data-theme="light"] .sort-pill,
+[data-theme="light"] .logo-text {
+  font-family: 'Playfair Display', Georgia, serif !important;
+}
+
+/* ── Sidebar ─────────────────────────────────────────────── */
+[data-theme="light"] .sidebar {
+  background: var(--s1) !important;
+  border-right: 1px solid var(--b2) !important;
+}
+
+/* Logo area — masthead style, stacked */
+[data-theme="light"] .sb-logo {
+  height: auto !important;
+  flex-direction: column !important;
+  align-items: flex-start !important;
+  justify-content: center !important;
+  padding: 14px 18px 12px !important;
+  border-bottom: 3px solid var(--t1) !important;
+  gap: 4px !important;
+}
+[data-theme="light"] .logo-text {
+  font-family: 'Playfair Display SC', Georgia, serif !important;
+  font-size: 18px !important;
+  font-weight: 700 !important;
+  font-style: normal !important;
+  letter-spacing: 1px !important;
+  color: var(--t1) !important;
+  line-height: 1 !important;
+}
+[data-theme="light"] .logo-text em {
+  font-style: normal !important;
+}
+
+/* Dateline injected by theme.js */
+[data-theme="light"] .broadsheet-dateline {
+  font-family: 'Playfair Display', Georgia, serif !important;
+  font-size: 8px !important;
+  font-weight: 400 !important;
+  letter-spacing: 1.5px !important;
+  color: var(--t4) !important;
+  line-height: 1 !important;
+}
+
+[data-theme="light"] .sb-label {
+  font-size: 8px !important;
+  letter-spacing: 2px !important;
+  color: var(--t4) !important;
+  font-family: 'Playfair Display', Georgia, serif !important;
+}
+
+[data-theme="light"] .sb-item {
+  padding: 8px 18px !important;
+}
+[data-theme="light"] .sb-item-name {
+  font-size: 13px !important;
+  font-weight: 400 !important;
+  color: var(--t2) !important;
+  font-style: italic !important;
+}
+[data-theme="light"] .sb-item.active .sb-item-name {
+  font-weight: 700 !important;
+  font-style: normal !important;
+  color: var(--t1) !important;
+}
+[data-theme="light"] .sb-item.active::before {
+  background: var(--t1) !important;
+  border-radius: 0 !important;
+  width: 3px !important;
+}
+[data-theme="light"] .sb-item.active i {
+  color: var(--t1) !important;
+}
+[data-theme="light"] .sb-sub-name {
+  font-size: 12px !important;
+  font-style: italic !important;
+}
+[data-theme="light"] .sb-sub-item.active .sb-sub-name {
+  font-style: normal !important;
+  font-weight: 700 !important;
+  color: var(--t1) !important;
+}
+[data-theme="light"] .sb-sub-item.active::before {
+  background: var(--t1) !important;
+  border-radius: 0 !important;
+}
+[data-theme="light"] .sb-divider {
+  background: var(--b2) !important;
+}
+[data-theme="light"] .sb-user {
+  border-top: 1px solid var(--b2) !important;
+}
+[data-theme="light"] .sb-user-name {
+  font-family: 'Playfair Display', Georgia, serif !important;
+  font-size: 13px !important;
+  font-weight: 700 !important;
+}
+[data-theme="light"] .sb-user-role {
+  font-family: 'Playfair Display', Georgia, serif !important;
+  font-size: 11px !important;
+  font-style: italic !important;
+}
+
+/* ── Topbar ──────────────────────────────────────────────── */
+[data-theme="light"] .topbar {
+  background: var(--s1) !important;
+  border-bottom: 3px solid var(--t1) !important;
+  height: 56px !important;
+}
+[data-theme="light"] .tb-search {
+  background: var(--s2) !important;
+  border-color: var(--b2) !important;
+  border-radius: 0 !important;
+}
+[data-theme="light"] .tb-search input {
+  font-family: 'Playfair Display', Georgia, serif !important;
+  font-size: 12px !important;
+  font-style: italic !important;
+  color: var(--t2) !important;
+}
+[data-theme="light"] .tb-search input::placeholder {
+  font-style: italic !important;
+  color: var(--t4) !important;
+}
+[data-theme="light"] .icon-btn {
+  border-radius: 0 !important;
+  border-color: var(--b2) !important;
+}
+[data-theme="light"] .write-btn {
+  font-family: 'Playfair Display SC', Georgia, serif !important;
+  font-size: 10px !important;
+  letter-spacing: 1px !important;
+  border-radius: 0 !important;
+  padding: 8px 16px !important;
+  background: var(--t1) !important;
+  color: var(--s1) !important;
+  border: none !important;
+  transition: none !important;
+}
+[data-theme="light"] .write-btn:hover {
+  opacity: 0.8 !important;
+}
+
+/* ── Feed header ─────────────────────────────────────────── */
+[data-theme="light"] .feed-header {
+  background: var(--s1) !important;
+  border-bottom: 1px solid var(--b2) !important;
+  height: 40px !important;
+}
+[data-theme="light"] .feed-title {
+  font-size: 11px !important;
+  font-weight: 700 !important;
+  letter-spacing: 2px !important;
+  text-transform: uppercase !important;
+  font-style: normal !important;
+  color: var(--t1) !important;
+}
+[data-theme="light"] .sort-pill {
+  font-size: 10px !important;
+  font-weight: 700 !important;
+  letter-spacing: 1px !important;
+  text-transform: uppercase !important;
+  font-style: normal !important;
+  border-radius: 0 !important;
+  border-color: var(--b2) !important;
+  color: var(--t3) !important;
+  padding: 3px 10px !important;
+  transition: none !important;
+}
+[data-theme="light"] .sort-pill.active {
+  background: var(--t1) !important;
+  border-color: var(--t1) !important;
+  color: var(--s1) !important;
+}
+[data-theme="light"] .sort-pill:hover:not(.active) {
+  background: var(--s2) !important;
+}
+
+/* ── Feed list → 2-column card grid ─────────────────────── */
+[data-theme="light"] .feed-list {
+  display: grid !important;
+  grid-template-columns: 1fr 1fr !important;
+  gap: 0 !important;
+  padding: 0 !important;
+  align-content: start !important;
+  overflow-y: auto !important;
+}
+
+/* Non-thread children span both columns */
+[data-theme="light"] .feed-list > div:not(.thread) {
+  grid-column: 1 / -1 !important;
+}
+
+/* ── Thread card ─────────────────────────────────────────── */
+[data-theme="light"] .thread {
+  background: var(--s1) !important;
+  border-bottom: 1px solid var(--b2) !important;
+  border-right: none !important;
+  display: flex !important;
+  flex-direction: column !important;
+  transition: none !important;
+  min-height: 160px !important;
+}
+/* Left column gets a right border to separate the two columns */
+[data-theme="light"] .thread:nth-child(odd) {
+  border-right: 1px solid var(--b2) !important;
+}
+[data-theme="light"] .thread:hover {
+  background: var(--s2) !important;
+}
+[data-theme="light"] .thread--pinned {
+  background: var(--ac-bg) !important;
+  border-color: var(--ac-border) !important;
+}
+
+/* thread-main becomes column — accent becomes top rule */
+[data-theme="light"] .thread-main {
+  flex-direction: column !important;
+  align-items: stretch !important;
+  flex: 1 !important;
+}
+
+/* thread-accent → horizontal rule at top of card */
+[data-theme="light"] .thread-accent {
+  width: 100% !important;
+  height: 3px !important;
+  align-self: auto !important;
+  flex-shrink: 0 !important;
+  border-radius: 0 !important;
+  order: -1 !important;
+}
+
+/* Hide avatar */
+[data-theme="light"] .thread-av-wrap {
+  display: none !important;
+}
+
+/* Thread body */
+[data-theme="light"] .thread-body {
+  padding: 12px 14px 0 14px !important;
+  align-self: auto !important;
+  flex: 1 !important;
+  min-width: 0 !important;
+  display: flex !important;
+  flex-direction: column !important;
+}
+
+/* Space tag above title */
+[data-theme="light"] .thread-tags-row {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  gap: 4px !important;
+  margin-bottom: 6px !important;
+}
+[data-theme="light"] .thread-tags-col {
+  display: none !important;
+}
+[data-theme="light"] .thread-top-tags {
+  display: none !important;
+}
+[data-theme="light"] .thread-tag {
+  font-size: 8px !important;
+  font-weight: 700 !important;
+  letter-spacing: 1.5px !important;
+  text-transform: uppercase !important;
+  font-style: normal !important;
+  padding: 2px 6px !important;
+  border-radius: 0 !important;
+}
+
+/* Title: allow 2-line wrap, serif */
+[data-theme="light"] .thread-title {
+  font-size: 15px !important;
+  font-weight: 700 !important;
+  line-height: 1.3 !important;
+  letter-spacing: -.2px !important;
+  white-space: normal !important;
+  overflow: hidden !important;
+  text-overflow: unset !important;
+  display: -webkit-box !important;
+  -webkit-line-clamp: 2 !important;
+  -webkit-box-orient: vertical !important;
+  color: var(--t1) !important;
+  margin-bottom: 5px !important;
+}
+
+/* Preview */
+[data-theme="light"] .thread-preview {
+  font-size: 12px !important;
+  line-height: 1.6 !important;
+  font-style: italic !important;
+  color: var(--t3) !important;
+  white-space: normal !important;
+  overflow: hidden !important;
+  text-overflow: unset !important;
+  display: -webkit-box !important;
+  -webkit-line-clamp: 2 !important;
+  -webkit-box-orient: vertical !important;
+  margin-bottom: 8px !important;
+  flex: 1 !important;
+}
+
+/* Participants row */
+[data-theme="light"] .participants-row {
+  padding: 8px 0 12px !important;
+  flex-shrink: 0 !important;
+}
+[data-theme="light"] .pav {
+  width: 18px !important;
+  height: 18px !important;
+  font-size: 7px !important;
+  border-radius: 0 !important;
+  border-color: var(--s1) !important;
+}
+[data-theme="light"] .thread--pinned .pav {
+  border-color: var(--ac-bg) !important;
+}
+[data-theme="light"] .part-label {
+  font-size: 10px !important;
+  font-style: italic !important;
+  color: var(--t4) !important;
+}
+[data-theme="light"] .thread-meta {
+  display: none !important;
+}
+[data-theme="light"] .thread-save-btn {
+  top: 8px !important;
+  left: auto !important;
+  right: 8px !important;
+}
+
+/* ── Right panel ─────────────────────────────────────────── */
+[data-theme="light"] .right-panel {
+  background: var(--s1) !important;
+  border-left: 1px solid var(--b2) !important;
+}
+[data-theme="light"] .rw {
+  background: var(--s1) !important;
+  border: 1px solid var(--b2) !important;
+  border-radius: 0 !important;
+}
+[data-theme="light"] .rw-label {
+  font-size: 8px !important;
+  font-weight: 700 !important;
+  letter-spacing: 2px !important;
+  text-transform: uppercase !important;
+  font-style: normal !important;
+  color: var(--t4) !important;
+  border-bottom: 1px solid var(--b2) !important;
+  padding-bottom: 6px !important;
+  margin-bottom: 10px !important;
+}
+[data-theme="light"] .stat-card {
+  background: var(--s2) !important;
+  border-radius: 0 !important;
+}
+[data-theme="light"] .stat-n {
+  font-size: 20px !important;
+  font-weight: 700 !important;
+  color: var(--t1) !important;
+}
+[data-theme="light"] .stat-l {
+  font-family: 'Playfair Display', Georgia, serif !important;
+  font-size: 10px !important;
+  font-style: italic !important;
+  color: var(--t4) !important;
+}
+[data-theme="light"] .p-name {
+  font-style: italic !important;
+  font-size: 11px !important;
+}
+[data-theme="light"] .p-bar-wrap {
+  background: var(--b1) !important;
+  height: 2px !important;
+}
+[data-theme="light"] .p-bar {
+  height: 2px !important;
+}
+
+/* ── Post page ───────────────────────────────────────────── */
+[data-theme="light"] .post-title {
+  font-family: 'Playfair Display', Georgia, serif !important;
+  font-size: 28px !important;
+  font-weight: 700 !important;
+  letter-spacing: -.5px !important;
+  line-height: 1.2 !important;
+  color: var(--t1) !important;
+}
+[data-theme="light"] .post-body {
+  font-family: 'Playfair Display', Georgia, serif !important;
+  font-size: 15px !important;
+  line-height: 1.85 !important;
+  color: var(--t2) !important;
+  border-bottom: 1px solid var(--b2) !important;
+}
+[data-theme="light"] .reply-text {
+  font-family: 'Playfair Display', Georgia, serif !important;
+  font-size: 14px !important;
+  line-height: 1.75 !important;
+}
+[data-theme="light"] .reply-author {
+  font-family: 'Playfair Display', Georgia, serif !important;
+  font-size: 13px !important;
+  font-weight: 700 !important;
+}
+[data-theme="light"] .reply-box-ta {
+  font-family: 'Playfair Display', Georgia, serif !important;
+  font-size: 14px !important;
+  font-style: italic !important;
+}
+[data-theme="light"] .post-back {
+  font-family: 'Playfair Display', Georgia, serif !important;
+  font-size: 11px !important;
+  font-style: italic !important;
+}
+
+/* ── Buttons ─────────────────────────────────────────────── */
+[data-theme="light"] .btn-primary {
+  font-family: 'Playfair Display SC', Georgia, serif !important;
+  font-size: 11px !important;
+  letter-spacing: 1px !important;
+  border-radius: 0 !important;
+  background: var(--t1) !important;
+  color: var(--s1) !important;
+  border: none !important;
+  transition: none !important;
+}
+[data-theme="light"] .btn-ghost {
+  font-family: 'Playfair Display', Georgia, serif !important;
+  font-size: 12px !important;
+  border-radius: 0 !important;
+  border-color: var(--b2) !important;
+  transition: none !important;
+}
+
+/* ── Composer ────────────────────────────────────────────── */
+[data-theme="light"] .comp-title-input {
+  font-family: 'Playfair Display', Georgia, serif !important;
+  font-size: 22px !important;
+  font-weight: 700 !important;
+}
+[data-theme="light"] .comp-ta {
+  font-family: 'Playfair Display', Georgia, serif !important;
+  font-size: 14px !important;
+  font-style: italic !important;
+  line-height: 1.8 !important;
+}
+
+/* ── Misc: zero border-radius on structural surfaces ─────── */
+[data-theme="light"] .sb-logo img,
+[data-theme="light"] .tb-search-drop,
+[data-theme="light"] .av-dd,
+[data-theme="light"] .ucard,
+[data-theme="light"] .slash-menu,
+[data-theme="light"] .mention-drop,
+[data-theme="light"] .ref-popup {
+  border-radius: 0 !important;
+}
+[data-theme="light"] .tb-search-drop,
+[data-theme="light"] .av-dd,
+[data-theme="light"] .ucard,
+[data-theme="light"] .slash-menu,
+[data-theme="light"] .mention-drop {
+  border: 1px solid var(--b2) !important;
+  box-shadow: 2px 2px 0 var(--b2) !important;
+}
+
+/* ── Mobile: single column ───────────────────────────────── */
+@media (max-width: 767.99px) {
+  [data-theme="light"] .feed-list {
+    grid-template-columns: 1fr !important;
+  }
+  [data-theme="light"] .thread:nth-child(odd) {
+    border-right: none !important;
+  }
+}
