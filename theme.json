@@ -6,23 +6,30 @@
   "author": "ResofireV2",
   "description": "Newspaper broadsheet aesthetic. Black on white, serif type, 2-column card grid, today's date in the masthead.",
   "homepage": "https://github.com/ResofireV2/nexus-theme-broadsheet",
-  "categories": ["light", "editorial", "grid", "minimal"],
+  "categories": [
+    "light",
+    "editorial",
+    "grid",
+    "minimal"
+  ],
   "modes": {
     "light": {
       "variables": {
-        "--bg":  "#f4f2ee",
-        "--s1":  "#ffffff",
-        "--s2":  "#eeece8",
-        "--s3":  "#e4e2dc",
-        "--t1":  "#0a0a08",
-        "--t2":  "rgba(10,10,8,0.75)",
-        "--t3":  "rgba(10,10,8,0.55)",
-        "--t4":  "rgba(10,10,8,0.38)",
-        "--t5":  "rgba(10,10,8,0.22)",
-        "--b1":  "rgba(10,10,8,0.10)",
-        "--b2":  "rgba(10,10,8,0.16)",
-        "--b3":  "rgba(10,10,8,0.22)"
+        "--bg": "#f4f2ee",
+        "--s1": "#ffffff",
+        "--s2": "#eeece8",
+        "--s3": "#e4e2dc",
+        "--t1": "#0a0a08",
+        "--t2": "rgba(10,10,8,0.75)",
+        "--t3": "rgba(10,10,8,0.55)",
+        "--t4": "rgba(10,10,8,0.38)",
+        "--t5": "rgba(10,10,8,0.22)",
+        "--b1": "rgba(10,10,8,0.10)",
+        "--b2": "rgba(10,10,8,0.16)",
+        "--b3": "rgba(10,10,8,0.22)"
       }
     }
-  }
+  },
+  "logo_url": "https://raw.githubusercontent.com/ResofireV2/nexus-theme-broadsheet/main/priv/static/logo.webp",
+  "banner_url": "https://raw.githubusercontent.com/ResofireV2/nexus-theme-broadsheet/main/priv/static/banner.webp"
 }
